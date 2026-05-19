@@ -1,0 +1,2 @@
+This project explores key factors affecting airline efficiency and passenger satisfaction using real-world aviation data. The goal is to identify patterns behind flight delays, cancellations, and customer satisfaction levels by applying data mining and statistical analysis techniques.
+Refer to the report and powerpoint for a better understanding off all the techniques and steps applied.
